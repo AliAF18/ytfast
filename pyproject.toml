@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ytfast"
+version = "0.1.0"
+description = "Search YouTube from the terminal and open the best match in your browser in about a second. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "AliAF18"}]
+keywords = ["youtube", "search", "cli", "launcher", "play", "terminal", "productivity"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+ytfast = "ytfast:main"
+
+[project.urls]
+Homepage = "https://github.com/AliAF18/ytfast"
+
+[tool.setuptools]
+py-modules = ["ytfast"]
